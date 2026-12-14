@@ -4,5 +4,5 @@
 Тема проекта: JSON и работа с ним в различных языках программирования
 CSS-фреймворк: Jeet
 
-Живой сайт: https://krydze.github.io/verctka_json/
+Живой сайт: https://krydze.github.io/
 Репозиторий: https://github.com/KRydze/verctka_json
