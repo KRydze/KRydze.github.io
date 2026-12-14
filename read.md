@@ -5,4 +5,4 @@
 CSS-фреймворк: Jeet
 
 Живой сайт: https://krydze.github.io/
-Репозиторий: https://github.com/KRydze/verctka_json
+Репозиторий: ФИО: https://github.com/KRydze/KRydze.github.io
